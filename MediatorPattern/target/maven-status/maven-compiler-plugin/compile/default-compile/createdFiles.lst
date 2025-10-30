@@ -1,0 +1,10 @@
+model\Manager.class
+model\TeamMember$1.class
+model\Tester.class
+model\Role.class
+model\Developer.class
+mediator\Mediator.class
+app\Main.class
+model\TeamMember.class
+mediator\ProjectManager.class
+mediator\ProjectManager$1.class
